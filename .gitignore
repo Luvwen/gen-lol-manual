@@ -1,0 +1,16 @@
+# Maven
+target/
+
+# IntelliJ y VS Code
+.idea/
+*.iml
+.vscode/
+
+# Archivos generados o con secretos
+*.log
+*.jfr
+*.hprof
+.env
+
+# Carpetas Docs que no necesito subir
+docs/
