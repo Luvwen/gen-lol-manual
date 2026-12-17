@@ -1,4 +1,5 @@
-import com.genlolmanual.ejemplo.Coche;
+package com.genlolmanual.ejemplo;
+
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
 
